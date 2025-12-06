@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["file:///E:/hd_media_next/gabi_salon/pages/index.js"],"sourcesContent":["import Image from \"next/image\";\nimport { Geist, Geist_Mono } from \"next/font/google\";\nimport Hero from \"component/Slider\";\nimport Specialist from \"component/Specialist\";\nimport Pricelist from \"component/Pricelist\";\n\n// const geistSans = Geist({\n//   variable: \"--font-geist-sans\",\n//   subsets: [\"latin\"],\n// });\n\n// const geistMono = Geist_Mono({\n//   variable: \"--font-geist-mono\",\n//   subsets: [\"latin\"],\n// });\n\nexport default function Home() {\n  return (\n    <div>\n     <Hero/>\n     <Specialist/>\n     <Pricelist/>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;;;;;;;;;AAIA;;;;;;AAYe,SAAS;IACtB,qBACE,qKAAC;;0BACA,qKAAC;;;;;0BACD,qKAAC;;;;;0BACD,qKAAC,4JAAS;;;;;;;;;;;AAGf"}}]
+}

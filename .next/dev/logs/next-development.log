@@ -1,0 +1,44 @@
+[00:00:01.835] Server  LOG      ✓ Ready in 1203ms
+[00:00:09.402] Server  ERROR   React does not recognize the `whileInView` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `whileinview` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+[00:00:09.403] Server  ERROR   React does not recognize the `whileHover` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `whilehover` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+[00:00:10.324] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:00:10.324] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileInView whileinview
+[00:00:10.445] Browser WARN    Image with src "/assets/images/logo1.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:16.017] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service2.webp" "received" null
+[00:00:16.018] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/slider1.jpg" "received" null
+[00:00:16.019] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service3.webp" "received" null
+[00:00:16.022] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service1.webp" "received" null
+[00:00:16.024] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service4.webp" "received" null
+[00:00:16.035] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/slide2.jpg" "received" null
+[00:01:02.718] Server  LOG      ✓ Compiled in 79ms
+[00:03:35.983] Server  LOG      ✓ Compiled in 1755ms
+[00:04:47.306] Server  LOG      ✓ Compiled in 396ms
+[00:12:06.776] Server  LOG      ✓ Compiled in 590ms
+[00:16:04.603] Server  LOG      ✓ Compiled in 1295ms
+[00:16:06.849] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:16:41.664] Server  LOG      ✓ Compiled in 84ms
+[00:16:42.640] Browser LOG     Refreshing page data due to server-side change
+[00:16:49.358] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:16:49.358] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileInView whileinview
+[00:16:49.358] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:16:49.504] Browser WARN    Image with src "/assets/images/logo1.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:16:55.524] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service2.webp" "received" null
+[00:16:55.529] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service1.webp" "received" null
+[00:16:55.550] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service3.webp" "received" null
+[00:16:55.950] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/slide2.jpg" "received" null
+[00:16:55.960] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/service4.webp" "received" null
+[00:16:56.067] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/assets/images/background/slider1.jpg" "received" null
+[00:27:44.175] Server  LOG      ✓ Compiled in 519ms
+[00:28:18.917] Server  LOG      ✓ Compiled in 519ms
+[00:28:31.719] Server  LOG      ✓ Compiled in 62ms
+[00:28:40.072] Server  LOG      ✓ Compiled in 223ms
+[00:29:00.400] Server  LOG      ✓ Compiled in 315ms
+[00:29:07.913] Server  LOG      ✓ Compiled in 123ms
+[00:29:54.382] Server  LOG      ✓ Compiled in 125ms
+[00:30:03.771] Server  LOG      ✓ Compiled in 98ms
+[00:30:13.153] Server  LOG      ✓ Compiled in 105ms
+[00:37:12.207] Server  LOG      ✓ Compiled in 655ms
+[00:37:13.643] Browser WARN    Image with src "/assets/images/about_logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:37:40.415] Server  LOG      ✓ Compiled in 86ms
+[00:38:19.803] Server  LOG      ✓ Compiled in 65ms
+[00:53:33.433] Server  LOG      ✓ Compiled in 381ms

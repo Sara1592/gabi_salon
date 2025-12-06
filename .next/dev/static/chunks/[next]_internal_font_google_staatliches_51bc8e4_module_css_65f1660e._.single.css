@@ -1,0 +1,39 @@
+/* [next]/internal/font/google/staatliches_51bc8e4.module.css [client] (css) */
+@font-face {
+  font-family: Staatliches;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../media/dc958db469d42dcc-s.79948aae.woff2") format("woff2");
+  unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Staatliches;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../media/b3b494a920a47c2f-s.p.d2ffe5df.woff2") format("woff2");
+  unicode-range: U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Staatliches Fallback;
+  src: local(Arial);
+  ascent-override: 111.45%;
+  descent-override: 35.19%;
+  line-gap-override: 0.0%;
+  size-adjust: 85.24%;
+}
+
+.staatliches_51bc8e4-module__oPm6-G__className {
+  font-family: Staatliches, Staatliches Fallback;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.staatliches_51bc8e4-module__oPm6-G__variable {
+  --font-staatliches: "Staatliches", "Staatliches Fallback";
+}
+
+/*# sourceMappingURL=%5Bnext%5D_internal_font_google_staatliches_51bc8e4_module_css_65f1660e._.single.css.map*/
